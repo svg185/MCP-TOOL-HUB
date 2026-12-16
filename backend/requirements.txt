@@ -1,0 +1,33 @@
+# Core Web & MCP Server
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+mcp==1.3.0
+pydantic==2.10.6
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+httpx==0.28.1
+
+# Primary AI Provider (Google Gemini)
+google-genai==1.5.0
+
+# Advanced RAG Pipeline & Vector Store
+chromadb==0.6.3
+rank-bm25==0.2.2
+pymupdf==1.25.3
+python-docx==1.1.2
+
+# Machine Learning & Data Science
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# System Telemetry
+psutil==6.1.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.3
+
+# Optional AI Providers (not required for startup or core features)
+# openai==1.63.2

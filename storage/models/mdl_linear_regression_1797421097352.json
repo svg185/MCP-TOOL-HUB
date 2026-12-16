@@ -1,0 +1,136 @@
+{
+  "id": "mdl_linear_regression_1797421097352",
+  "name": "Linear Regression (Metro Housing Valuation)",
+  "version": 2,
+  "datasetId": "housing_prices",
+  "datasetName": "Metro Housing Valuation",
+  "algorithm": "linear_regression",
+  "taskType": "regression",
+  "targetColumn": "price_usd",
+  "featureColumns": [
+    "sqft",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "distance_km"
+  ],
+  "trainedAt": "2026-12-16T11:38:17.363Z",
+  "trainingTimeMs": 12.17,
+  "trainSamples": 18,
+  "testSamples": 6,
+  "cvScore": 0.9566,
+  "trainingConfig": {
+    "testRatio": 0.25,
+    "splitMethod": "deterministic_shuffle",
+    "encodedFeatures": 5
+  },
+  "metrics": {
+    "mae": 13289.639,
+    "mse": 301205349.175,
+    "rmse": 17355.269,
+    "r2": 0.9566,
+    "cvScore": 0.9566
+  },
+  "featureImportance": [
+    {
+      "feature": "sqft",
+      "importance": 1
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.435
+    },
+    {
+      "feature": "age_years",
+      "importance": 0.107
+    },
+    {
+      "feature": "distance_km",
+      "importance": 0.104
+    },
+    {
+      "feature": "bedrooms",
+      "importance": 0.048
+    }
+  ],
+  "evaluationSeries": [
+    {
+      "label": "S1",
+      "actual": 215000,
+      "predicted": 187870.24
+    },
+    {
+      "label": "S2",
+      "actual": 252000,
+      "predicted": 246984.81
+    },
+    {
+      "label": "S3",
+      "actual": 442000,
+      "predicted": 435732.68
+    },
+    {
+      "label": "S4",
+      "actual": 291000,
+      "predicted": 300903.1
+    },
+    {
+      "label": "S5",
+      "actual": 324000,
+      "predicted": 325306.03
+    },
+    {
+      "label": "S6",
+      "actual": 188000,
+      "predicted": 157883.56
+    }
+  ],
+  "modelState": {
+    "weights": [
+      67618.5616698481,
+      3244.059924837414,
+      29383.83137106238,
+      -7218.608382150442,
+      -7019.092306362231
+    ],
+    "bias": 424888.8888888889,
+    "means": [
+      2132.777777777778,
+      3.6666666666666665,
+      2.638888888888889,
+      8.11111111111111,
+      6.599999999999999
+    ],
+    "stds": [
+      516.9010818281016,
+      0.8164965809277261,
+      0.6412997989230664,
+      6.172419738813845,
+      3.254228019054596
+    ],
+    "encoderSpec": {
+      "sourceColumns": [
+        "sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_km"
+      ],
+      "numericColumns": [
+        "sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_km"
+      ],
+      "categoricalMappings": [],
+      "encodedNames": [
+        "sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_km"
+      ]
+    }
+  }
+}

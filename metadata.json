@@ -1,0 +1,6 @@
+{
+  "name": "ML-MCP HUB",
+  "description": "AI-Powered Modular MCP Server with Advanced RAG Architecture, Machine Learning Engine, System Telemetry, and Phase 1 Windows 11 Foundation Blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

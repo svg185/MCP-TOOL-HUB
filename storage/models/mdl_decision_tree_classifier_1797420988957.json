@@ -1,0 +1,160 @@
+{
+  "id": "mdl_decision_tree_classifier_1797420988957",
+  "name": "Decision Tree Classifier (Student Performance Prediction (Demo))",
+  "version": 1,
+  "datasetId": "student_performance",
+  "datasetName": "Student Performance Prediction (Demo)",
+  "algorithm": "decision_tree_classifier",
+  "taskType": "classification",
+  "targetColumn": "performance_category",
+  "featureColumns": [
+    "study_hours",
+    "attendance_pct",
+    "previous_marks",
+    "assignment_score"
+  ],
+  "trainedAt": "2026-12-16T11:36:28.960Z",
+  "trainingTimeMs": 3.6,
+  "trainSamples": 18,
+  "testSamples": 6,
+  "cvScore": 1,
+  "classImbalanceHandled": false,
+  "trainingConfig": {
+    "testRatio": 0.25,
+    "splitMethod": "stratified",
+    "cvFolds": 3,
+    "classWeight": "uniform",
+    "encodedFeatures": 4
+  },
+  "metrics": {
+    "accuracy": 1,
+    "precision": 1,
+    "recall": 1,
+    "f1Score": 1,
+    "cvScore": 1
+  },
+  "featureImportance": [
+    {
+      "feature": "study_hours",
+      "importance": 1
+    },
+    {
+      "feature": "attendance_pct",
+      "importance": 0
+    },
+    {
+      "feature": "previous_marks",
+      "importance": 0
+    },
+    {
+      "feature": "assignment_score",
+      "importance": 0
+    }
+  ],
+  "evaluationSeries": [
+    {
+      "label": "high",
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "label": "low",
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "label": "medium",
+      "actual": 2,
+      "predicted": 2
+    }
+  ],
+  "confusionMatrix": {
+    "labels": [
+      "high",
+      "low",
+      "medium"
+    ],
+    "matrix": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "modelState": {
+    "labels": [
+      "high",
+      "low",
+      "medium"
+    ],
+    "tree": {
+      "leaf": false,
+      "featureIdx": 0,
+      "threshold": -0.6704728915512428,
+      "left": {
+        "leaf": true,
+        "value": 1,
+        "classIdx": 1
+      },
+      "right": {
+        "leaf": false,
+        "featureIdx": 0,
+        "threshold": 0.5598123172175427,
+        "left": {
+          "leaf": true,
+          "value": 2,
+          "classIdx": 2
+        },
+        "right": {
+          "leaf": true,
+          "value": 0,
+          "classIdx": 0
+        }
+      }
+    },
+    "means": [
+      17.22222222222222,
+      78.11111111111111,
+      70.05555555555556,
+      73.11111111111111
+    ],
+    "stds": [
+      8.534606386520677,
+      14.51393540662402,
+      15.160153261546542,
+      15.26393312095502
+    ],
+    "encoderSpec": {
+      "sourceColumns": [
+        "study_hours",
+        "attendance_pct",
+        "previous_marks",
+        "assignment_score"
+      ],
+      "numericColumns": [
+        "study_hours",
+        "attendance_pct",
+        "previous_marks",
+        "assignment_score"
+      ],
+      "categoricalMappings": [],
+      "encodedNames": [
+        "study_hours",
+        "attendance_pct",
+        "previous_marks",
+        "assignment_score"
+      ]
+    }
+  }
+}
